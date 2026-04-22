@@ -3,13 +3,19 @@
 import { useState, useEffect, useCallback } from "react";
 
 const CATEGORIES = [
-  { id: "all", label: "ALL", query: "fine art galleries art fairs high jewelry design culture NYC 2026" },
+  { id: "all", label: "ALL", query: "fine art galleries art fairs high jewelry design culture NYC auctions music 2026" },
   { id: "art", label: "ART WORLD", query: "blue chip galleries art fairs Gagosian Hauser Wirth Frieze Art Basel 2026" },
+  { id: "auctions", label: "AUCTIONS", query: "Sotheby's Christie's Phillips Bonhams auction results estate jewelry fine art 2026" },
   { id: "culture", label: "CULTURE", query: "Dazed Fader Paper magazine culture fashion music editorial 2026" },
   { id: "jewelry", label: "HIGH JEWELRY", query: "high jewelry fine jewelry Cartier Van Cleef luxury jewelry news 2026" },
+  { id: "craft", label: "CRAFT", query: "metalsmithing lapidary studio jewelry craft material innovation jewelry makers 2026" },
   { id: "design", label: "DESIGN", query: "Architectural Digest Wallpaper magazine design architecture interiors 2026" },
   { id: "trade", label: "TRADE", query: "jewelry trade news JCK Rapaport gemstone market auction jewelry industry 2026" },
+  { id: "music", label: "MUSIC", query: "independent music artist deals label news sync licensing music industry culture 2026" },
+  { id: "luxury", label: "LUXURY", query: "LVMH Kering luxury conglomerate brand acquisitions retail luxury market news 2026" },
+  { id: "print", label: "PRINT", query: "art books Phaidon Rizzoli zines limited edition print culture publishing 2026" },
   { id: "nyc", label: "NYC", query: "New York City culture events openings art scene nightlife Brooklyn 2026" },
+  { id: "ritual", label: "RITUAL", query: "altar culture sacred objects indigenous craft ceremonial art spiritual practice 2026" },
 ];
 
 function Ticker({ items }) {
